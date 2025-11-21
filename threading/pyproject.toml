@@ -1,0 +1,9 @@
+[project]
+name = "threading"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "attrs>=23.1.0",
+]
